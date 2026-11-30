@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Rezbau Labs">
+  <!-- Ícono Rezbau Labs, versión del logo principal: fondo negro, R turquesa, punto blanco. Para fondos claros. -->
+  <rect width="1024" height="1024" rx="128" fill="#0A0A0A"/>
+  <g fill="#1FD1C2"><path fill-rule="evenodd" d="M312 171H557A218 218 0 0 1 557 607H375V789H248V235A64 64 0 0 1 312 171ZM375 298V480H557A91 91 0 0 0 557 298Z"/><path d="M457 560L595 533L748 752L642 825Z"/></g>
+  <circle cx="716.5" cy="255.5" r="76.5" fill="#FFFFFF"/>
+</svg>

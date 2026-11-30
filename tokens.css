@@ -1,0 +1,227 @@
+/* ==========================================================================
+   Rezbau Labs — design tokens
+   Source of truth for every color, type, spacing and motion value on the site.
+   Derived from the logo palette (#0A0A0A · #1FD1C2 · #C4F4EF · #F2F2EE).
+   Documented in BRAND.md. Components use the semantic tokens (--color-*),
+   never the raw palette (--rz-*).
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* ---------- Raw palette (do not use directly in components) ---------- */
+  /* Logo colors */
+  --rz-ink: #0a0a0a;        /* Ink: the logo's black */
+  --rz-teal: #1fd1c2;       /* Rezbau Teal: the logo's color (our "cyan") */
+  --rz-mint: #c4f4ef;       /* Mint: tint of the teal */
+  --rz-paper: #f2f2ee;      /* Paper: the logo's off-white */
+  --rz-white: #ffffff;      /* the logo's dot */
+
+  /* Derived */
+  --rz-teal-700: #0b6e66;   /* text-safe teal on light backgrounds */
+  --rz-teal-800: #08544e;
+  --rz-teal-300: #4ce0d3;
+  --rz-yellow: #ffd84d;     /* caption-box yellow: fills only */
+
+  --rz-gray-700: #4a4a45;
+  --rz-gray-600: #62625c;
+  --rz-gray-300: #d6d6cf;
+  --rz-gray-200: #e7e7e1;
+
+  --rz-night-900: #000000;
+  --rz-night-800: #0a0a0a;
+  --rz-night-700: #161615;
+  --rz-night-600: #1f1f1d;
+  --rz-night-500: #2e2e2b;
+
+  /* ---------- Semantic colors · light (default) ---------- */
+  --color-bg: var(--rz-paper);
+  --color-surface: var(--rz-white);
+  --color-surface-sunken: var(--rz-gray-200);
+  --color-surface-inverse: var(--rz-ink);
+  --color-border: var(--rz-gray-300);           /* decorative dividers only */
+  --color-border-strong: var(--rz-ink);         /* panel outlines, controls */
+
+  --color-text: var(--rz-ink);
+  --color-text-muted: var(--rz-gray-700);
+  --color-text-subtle: var(--rz-gray-600);
+  --color-text-inverse: var(--rz-paper);
+
+  --color-primary: var(--rz-teal);              /* fills: CTA, highlights */
+  --color-primary-hover: var(--rz-teal-300);
+  --color-on-primary: var(--rz-ink);
+  --color-primary-text: var(--rz-teal-700);     /* teal as text on light */
+  --color-primary-text-hover: var(--rz-teal-800);
+
+  --color-secondary: var(--rz-ink);             /* the logo's black panel */
+  --color-secondary-hover: #262624;
+  --color-on-secondary: var(--rz-paper);
+
+  --color-accent: var(--rz-mint);               /* soft backgrounds, badges */
+  --color-on-accent: var(--rz-ink);
+  --color-highlight: var(--rz-yellow);          /* caption box: fills only */
+  --color-on-highlight: var(--rz-ink);
+
+  --color-band: var(--rz-ink);                  /* dark band (CTA): ink in both themes */
+  --color-on-band: var(--rz-paper);
+  --color-on-band-muted: #bdbdb6;
+  --color-band-edge: var(--rz-ink);
+
+  --color-link: var(--rz-teal-700);
+  --color-link-hover: var(--rz-teal-800);
+  --color-focus: var(--rz-teal-700);
+  --color-shadow: var(--rz-ink);                /* hard "print" shadow */
+
+  --color-success: #1a7346;
+  --color-warning: #8a5a00;
+  --color-error: #b42318;
+  --color-info: #1d5fa8;
+
+  --halftone-dot: rgb(10 10 10 / 0.12);
+  --halftone-dot-band: rgb(31 209 194 / 0.28);  /* trama turquesa sobre la banda de tinta */
+
+  /* Ilustraciones de portadas genéricas: mismos colores en ambos temas */
+  --color-cover-edge: var(--rz-ink);
+  --color-cover-number: var(--rz-paper);
+  --color-cover-teal: var(--rz-teal);
+  --color-cover-mint: var(--rz-mint);
+  --color-cover-yellow: var(--rz-yellow);
+  --halftone-dot-cover: rgb(10 10 10 / 0.22);
+
+  /* ---------- Typography ---------- */
+  --font-display: "Poppins", "Poppins Fallback", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-ui: "Poppins", "Poppins Fallback", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Source Serif 4", "Source Serif Fallback", "Iowan Old Style", Georgia, "Times New Roman", serif;
+
+  --weight-regular: 400;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Fluid scale (≈ 1.25 at 360px → 1.333 at 1280px) */
+  --text-xs: 0.8125rem;                                   /* 13px · labels */
+  --text-sm: 0.9375rem;                                   /* 15px · UI */
+  --text-base: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);/* 17–19px · body */
+  --text-lg: clamp(1.1875rem, 1.1rem + 0.45vw, 1.4375rem);
+  --text-xl: clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.6vw, 2.625rem);
+  --text-3xl: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+  --text-hero: clamp(2.625rem, 1.5rem + 5.2vw, 5.75rem);
+
+  --leading-tight: 1.04;
+  --leading-snug: 1.2;
+  --leading-body: 1.6;
+  --tracking-display: -0.035em;
+  --tracking-label: 0.18em;                     /* like the "LABS" badge */
+
+  --measure: 62ch;
+
+  /* ---------- Space (4px base) ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-section: clamp(4.5rem, 3rem + 7vw, 9rem);
+  --gutter: clamp(1.25rem, 0.75rem + 2.5vw, 3rem);
+  --container: 72rem;
+
+  /* ---------- Shape ---------- */
+  --radius-sm: 6px;
+  --radius-md: 12px;                            /* the "LABS" badge */
+  --radius-lg: 20px;
+  --radius-icon: 12.5%;                         /* the icon square (128/1024) */
+  --radius-pill: 999px;
+  --border-width: 2px;
+  --border-width-panel: 3px;
+
+  --shadow-print-sm: 3px 3px 0 0 var(--color-shadow);
+  --shadow-print: 6px 6px 0 0 var(--color-shadow);
+  --shadow-print-lg: 10px 10px 0 0 var(--color-shadow);
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 480ms;
+
+  --focus-ring: 3px solid var(--color-focus);
+  --focus-offset: 3px;
+}
+
+/* ---------- Semantic colors · dark ----------
+   Declared twice (system preference and forced data-theme) because CSS has no
+   way to share a block between a media query and an attribute selector. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: var(--rz-night-800);
+    --color-surface: var(--rz-night-700);
+    --color-surface-sunken: var(--rz-night-900);
+    --color-surface-inverse: var(--rz-paper);
+    --color-border: var(--rz-night-500);
+    --color-border-strong: var(--rz-paper);
+    --color-text: var(--rz-paper);
+    --color-text-muted: #bdbdb6;
+    --color-text-subtle: #9a9a93;
+    --color-text-inverse: var(--rz-ink);
+    --color-primary-text: var(--rz-teal);
+    --color-primary-text-hover: var(--rz-mint);
+    --color-secondary: var(--rz-paper);
+    --color-secondary-hover: #ffffff;
+    --color-on-secondary: var(--rz-ink);
+    --color-accent: #123f3b;
+    --color-on-accent: var(--rz-mint);
+    --color-band-edge: var(--rz-teal);
+    --color-link: var(--rz-teal);
+    --color-link-hover: var(--rz-mint);
+    --color-focus: var(--rz-teal);
+    --color-shadow: var(--rz-teal);
+    --color-success: #5ccb8a;
+    --color-warning: #f2b84b;
+    --color-error: #ff8a7a;
+    --color-info: #7fb2ff;
+    --halftone-dot: rgb(242 242 238 / 0.08);
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-bg: var(--rz-night-800);
+  --color-surface: var(--rz-night-700);
+  --color-surface-sunken: var(--rz-night-900);
+  --color-surface-inverse: var(--rz-paper);
+  --color-border: var(--rz-night-500);
+  --color-border-strong: var(--rz-paper);
+  --color-text: var(--rz-paper);
+  --color-text-muted: #bdbdb6;
+  --color-text-subtle: #9a9a93;
+  --color-text-inverse: var(--rz-ink);
+  --color-primary-text: var(--rz-teal);
+  --color-primary-text-hover: var(--rz-mint);
+  --color-secondary: var(--rz-paper);
+  --color-secondary-hover: #ffffff;
+  --color-on-secondary: var(--rz-ink);
+  --color-accent: #123f3b;
+  --color-on-accent: var(--rz-mint);
+  --color-band-edge: var(--rz-teal);
+  --color-link: var(--rz-teal);
+  --color-link-hover: var(--rz-mint);
+  --color-focus: var(--rz-teal);
+  --color-shadow: var(--rz-teal);
+  --color-success: #5ccb8a;
+  --color-warning: #f2b84b;
+  --color-error: #ff8a7a;
+  --color-info: #7fb2ff;
+  --halftone-dot: rgb(242 242 238 / 0.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+}
