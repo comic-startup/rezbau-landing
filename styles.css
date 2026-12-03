@@ -622,7 +622,7 @@ a:hover {
   background: var(--color-surface-sunken);
 }
 
-/* El CTA sigue a "Rounding up": el aire de arriba ya lo pone esa sección. */
+/* El CTA sigue a "The short version": el aire de arriba ya lo pone esa sección. */
 .section--flush-top {
   padding-top: 0;
 }
@@ -650,7 +650,7 @@ a:hover {
   align-items: center;
 }
 
-/* ---------- Rounding up: tres datos en columnas, como una tira de viñetas ---------- */
+/* ---------- The short version: tres datos en columnas, como una tira de viñetas ---------- */
 .facts {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
