@@ -80,12 +80,10 @@
   --halftone-dot: rgb(10 10 10 / 0.12);
   --halftone-dot-band: rgb(31 209 194 / 0.28);  /* trama turquesa sobre la banda de tinta */
 
-  /* Ilustraciones de portadas genéricas: mismos colores en ambos temas */
+  /* Ilustración de la portada genérica: mismos colores en ambos temas */
   --color-cover-edge: var(--rz-ink);
   --color-cover-number: var(--rz-paper);
   --color-cover-teal: var(--rz-teal);
-  --color-cover-mint: var(--rz-mint);
-  --color-cover-yellow: var(--rz-yellow);
   --halftone-dot-cover: rgb(10 10 10 / 0.22);
 
   /* ---------- Typography ---------- */

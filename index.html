@@ -6,8 +6,8 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'self'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
 
-  <title>Rezbau Labs · Software for comic readers</title>
-  <meta name="description" content="Rezbau Labs is a software studio for comic readers. We’re building an app to track your collection: issue details, collected editions compared, and your wishlist, owned and read lists.">
+  <title>Rezbau Labs · Young professionals solving problems</title>
+  <meta name="description" content="Rezbau Labs is a group of young professionals who got together to solve problems. It started as a passion project: an easier way to keep track of your comic book collection.">
   <link rel="canonical" href="https://rezbau.com/">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f2f2ee" media="(prefers-color-scheme: light)">
@@ -16,13 +16,13 @@
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rezbau Labs">
-  <meta property="og:title" content="Rezbau Labs · Software for comic readers">
-  <meta property="og:description" content="We’re building an app to track your comic collection: issue details, collected editions compared, and your wishlist, owned and read lists.">
+  <meta property="og:title" content="Rezbau Labs · Young professionals solving problems">
+  <meta property="og:description" content="A group of young professionals who got together to solve problems, starting with our own hobby: an easier way to keep track of your comic book collection.">
   <meta property="og:url" content="https://rezbau.com/">
   <meta property="og:image" content="https://rezbau.com/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Rezbau Labs logo with the line: Software for comic readers.">
+  <meta property="og:image:alt" content="Rezbau Labs logo with the line: Young professionals, solving problems together.">
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -47,7 +47,7 @@
     "url": "https://rezbau.com/",
     "logo": "https://rezbau.com/icon-512.png",
     "email": "info@rezbau.com",
-    "description": "Software studio building software for comic readers."
+    "description": "A group of young professionals who got together to solve problems, starting with comic book collecting."
   }
   </script>
 </head>
@@ -66,8 +66,8 @@
       </a>
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="#app">The app</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#app">What we’re building</a></li>
+          <li><a href="#rounding-up">Who we are</a></li>
         </ul>
       </nav>
       <a class="btn btn--primary btn--small" href="#early-access">Get early access</a>
@@ -75,20 +75,34 @@
   </header>
 
   <main id="main">
-    <!-- ============ Hero ============ -->
+    <!-- ============ Hero: primero el equipo, el producto es la consecuencia ============ -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero__grid">
+      <div class="wrap">
         <div class="hero__copy">
-          <h1 id="hero-title" class="hero__title">Software for comic readers<span class="dot" aria-hidden="true"></span></h1>
-          <p class="hero__lead">Rezbau Labs is a software studio for people who read and collect comics. We’re building an app to keep track of your collection, from single issues to the editions that collect them.</p>
+          <h1 id="hero-title" class="hero__title">Young professionals, solving problems together<span class="dot" aria-hidden="true"></span></h1>
+          <p class="hero__lead">We’re a group of young professionals who got together to solve problems. <span translate="no">Rezbau</span> started as a passion project: using code to fix an organizing problem we kept running into in our favorite hobby, collecting comics.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#early-access">Get early access</a>
-            <a class="btn btn--secondary" href="#app">See the app</a>
+            <a class="btn btn--secondary" href="#app">See what we’re building</a>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Vista previa de la app (en desarrollo). Datos de ejemplo: series y ediciones ficticias,
-             sin editoriales ni personajes reales. Los botones de estado funcionan solo con CSS. -->
+    <!-- ============ Producto ============ -->
+    <section class="section section--sunken" id="app" aria-labelledby="app-title">
+      <div class="wrap product">
+        <header class="product__head">
+          <span class="badge badge--highlight">In development</span>
+          <!-- "Mother Box" es un concepto de DC Comics: sirve como nombre en clave interno,
+               pero hay que revisarlo antes de usarlo como nombre público del producto. -->
+          <h2 id="app-title" class="section-title">Codename: <span translate="no">MOTHERBOX</span></h2>
+          <p class="section-intro">An easier way to keep track of your comic book collection.</p>
+        </header>
+
+        <!-- Vista previa de la app: a propósito, una sola pantalla (mostramos lo indispensable).
+             Datos de ejemplo con una serie ficticia, sin editoriales ni personajes reales.
+             Los botones de estado funcionan solo con CSS. -->
         <div class="app-window" role="group" aria-label="Preview of the collection app, in development">
           <div class="app-window__bar">
             <span class="app-window__title">My collection</span>
@@ -96,7 +110,7 @@
           </div>
           <div class="app-window__body">
             <div class="issue">
-              <div class="cover cover--teal" aria-hidden="true"><span class="cover__number">14</span></div>
+              <div class="cover" aria-hidden="true"><span class="cover__number">14</span></div>
               <div class="issue__info">
                 <p class="issue__series" translate="no">Saltmarsh Signal</p>
                 <p class="issue__number">Issue #14</p>
@@ -119,115 +133,30 @@
                 <label for="status-read">Read</label>
               </div>
               <div aria-live="polite">
-              <p class="status__note status__note--wishlist">On your wishlist. We'll show which editions collect it.</p>
-              <p class="status__note status__note--owned">In your collection, next to the rest of the run.</p>
-              <p class="status__note status__note--read">Marked as read. Issue #15 is next.</p>
+                <p class="status__note status__note--wishlist">On your wishlist, so you don’t forget it.</p>
+                <p class="status__note status__note--owned">In your collection, next to the rest of the run.</p>
+                <p class="status__note status__note--read">Marked as read. Issue #15 is next.</p>
               </div>
             </fieldset>
-
-            <div class="collected">
-              <p class="collected__title">Collected in 2 editions</p>
-              <ul class="collected__list">
-                <li><span class="chip chip--ink">Omnibus</span> Vol. 1 · #1–30</li>
-                <li><span class="chip chip--mint">Trade paperback</span> Vol. 3 · #13–18</li>
-              </ul>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ Producto ============ -->
-    <section class="section" id="app" aria-labelledby="app-title">
+    <!-- ============ Rounding up: resumen antes de la llamada a la acción ============ -->
+    <section class="section" id="rounding-up" aria-labelledby="rounding-up-title">
       <div class="wrap">
-        <header class="section-head">
-          <span class="badge badge--highlight">In development</span>
-          <h2 id="app-title" class="section-title">A collection app for comic readers</h2>
-          <!-- PLACEHOLDER: nombre de la app pendiente (TBA). Reemplazar cuando esté definido. -->
-          <p class="section-intro">Our first product doesn’t have a name yet. The first version does three things.</p>
-        </header>
-
-        <div class="panels">
-          <article class="panel panel--details">
-            <div class="panel__text">
-              <h3 class="panel__title">See every detail of an issue</h3>
-              <p>Cover date, credits, page count, UPC and ISBN for each issue, plus the collected editions it appears in.</p>
-            </div>
-            <div class="spec-row">
-              <div class="cover cover--teal" aria-hidden="true"><span class="cover__number">14</span></div>
-              <dl class="spec" aria-label="Example issue details">
-              <div><dt>Series</dt><dd>Saltmarsh Signal</dd></div>
-              <div><dt>Issue</dt><dd>#14</dd></div>
-              <div><dt>Credits</dt><dd>Story, art, colors, letters</dd></div>
-              <div><dt>Collected in</dt><dd>Omnibus Vol. 1, Vol. 3</dd></div>
-              </dl>
-            </div>
-          </article>
-
-          <article class="panel panel--compare">
-            <div class="panel__text">
-              <h3 class="panel__title">Compare collected editions</h3>
-              <p>Put an omnibus next to a trade paperback and see which issues each one collects before you buy.</p>
-            </div>
-            <table class="compare">
-              <caption class="visually-hidden">Example comparison of two editions</caption>
-              <thead>
-                <tr><th scope="col"><span class="visually-hidden">Detail</span></th><th scope="col">Omnibus</th><th scope="col">Trade paperback</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Issues</th><td>#1–30</td><td>#13–18</td></tr>
-                <tr><th scope="row">Format</th><td>Hardcover</td><td>Softcover</td></tr>
-                <tr><th scope="row">Has #14</th><td><span class="check" role="img" aria-label="Yes"></span></td><td><span class="check" role="img" aria-label="Yes"></span></td></tr>
-              </tbody>
-            </table>
-          </article>
-
-          <article class="panel panel--lists">
-            <div class="panel__text">
-              <h3 class="panel__title">Keep your wishlist, owned and read lists</h3>
-              <p>Mark what you want, what’s on your shelf and what you’ve read, and move issues between lists as your collection grows.</p>
-            </div>
-            <ul class="shelf" aria-label="Example lists">
-              <li class="shelf__item">
-                <div class="cover cover--teal cover--small" aria-hidden="true"><span class="cover__number">14</span></div>
-                <span class="shelf__name" translate="no">Saltmarsh Signal #14</span>
-                <span class="chip chip--ink">Read</span>
-              </li>
-              <li class="shelf__item">
-                <div class="cover cover--mint cover--small" aria-hidden="true"><span class="cover__number">3</span></div>
-                <span class="shelf__name" translate="no">Ironwood Parade #3</span>
-                <span class="chip chip--mint">Owned</span>
-              </li>
-              <li class="shelf__item">
-                <div class="cover cover--yellow cover--small" aria-hidden="true"><span class="cover__number">1</span></div>
-                <span class="shelf__name" translate="no">The Quiet Orbit #1</span>
-                <span class="chip chip--outline">Wishlist</span>
-              </li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ About ============ -->
-    <section class="section section--sunken" id="about" aria-labelledby="about-title">
-      <div class="wrap about">
-        <h2 id="about-title" class="section-title about__title">About Rezbau Labs</h2>
-        <div class="about__body">
-          <p class="about__lead">We’re a software studio, and we read comics.</p>
-          <p>Rezbau Labs makes software for people who read and collect them: tools that know the difference between an issue, a trade paperback and an omnibus, and that keep a collection in order without a spreadsheet.</p>
-          <p>Comics are our focus for now. The collection app is the first thing we're building.</p>
-          <dl class="facts">
-            <div><dt>What we make</dt><dd>Software for comic readers</dd></div>
-            <div><dt>Building now</dt><dd>A comic collection app</dd></div>
-            <div><dt>Get in touch</dt><dd><a href="mailto:info@rezbau.com">info@rezbau.com</a></dd></div>
-          </dl>
-        </div>
+        <h2 id="rounding-up-title" class="section-title">Rounding up</h2>
+        <dl class="facts">
+          <div><dt>Who we are</dt><dd>A group of friends with a passion project</dd></div>
+          <div><dt>Currently working on</dt><dd>Codename: <span translate="no">MOTHERBOX</span></dd></div>
+          <div><dt>Contact us</dt><dd><a href="mailto:info@rezbau.com">info@rezbau.com</a></dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- ============ CTA ============ -->
-    <section class="section" id="early-access" aria-labelledby="cta-title">
+    <section class="section section--flush-top" id="early-access" aria-labelledby="cta-title">
       <div class="wrap">
         <div class="cta">
           <h2 id="cta-title" class="cta__title">Get early access to the app</h2>
@@ -252,11 +181,11 @@
         <span class="lockup__name" aria-hidden="true" translate="no">Rezbau</span>
         <span class="lockup__labs" aria-hidden="true" translate="no">Labs</span>
       </a>
-      <p class="site-footer__tagline">Software for comic readers.</p>
+      <p class="site-footer__tagline">A group of friends with a passion project.</p>
       <nav class="site-footer__nav" aria-label="Footer">
         <ul>
-          <li><a href="#app">The app</a></li>
-          <li><a href="#about">About</a></li>
+          <li><a href="#app">What we’re building</a></li>
+          <li><a href="#rounding-up">Who we are</a></li>
           <li><a href="mailto:info@rezbau.com">info@rezbau.com</a></li>
         </ul>
       </nav>

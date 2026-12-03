@@ -1,6 +1,6 @@
 # Rezbau Labs — Brand
 
-Rezbau Labs is a software studio that builds software for comic readers. The identity starts from the logo: a black panel with a turquoise "R" and a white dot. Around it, the brand borrows from the printed comic (panels, ink, halftone, caption boxes) without leaving behind the clean look of a software brand.
+Rezbau Labs is a group of young professionals who got together to solve problems, starting with a passion project for comic collectors. The identity starts from the logo: a black panel with a turquoise "R" and a white dot. Around it, the brand borrows from the printed comic (panels, ink, halftone, caption boxes) without leaving behind the clean look of a software brand.
 
 **Voice:** reader to reader. Friendly, direct and specific. No corporate filler, no hype.
 

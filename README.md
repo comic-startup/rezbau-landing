@@ -25,7 +25,8 @@ python3 -m http.server 8080
 
 Las rutas son relativas, así que también funciona abriendo `index.html`, salvo la 404 (usa rutas absolutas porque GitHub Pages la sirve desde cualquier URL).
 
-## Placeholders pendientes
+## Pendientes
 
-- **Nombre de la app:** "TBA". Buscar `PLACEHOLDER` en `index.html`.
-- La vista previa de la app usa series y ediciones **ficticias** (Saltmarsh Signal, Ironwood Parade, The Quiet Orbit). No hay editoriales, logos ni personajes reales.
+- **Nombre del producto:** se muestra el nombre en clave `MOTHERBOX`. "Mother Box" es un concepto de DC Comics: sirve como nombre interno, pero hay que revisarlo antes de usarlo como nombre público.
+- **Idioma:** la landing está en inglés. Falta decidir si queda así o pasa a español.
+- La vista previa de la app muestra a propósito una sola pantalla, con una serie **ficticia** (Saltmarsh Signal). No hay editoriales, logos ni personajes reales.
